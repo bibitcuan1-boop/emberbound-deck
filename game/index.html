@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberbound — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scenery" aria-hidden="true">
+  <svg viewBox="0 0 1280 800" preserveAspectRatio="xMidYMax slice">
+    <polygon points="0,800 240,420 430,800" fill="#221410"/>
+    <polygon points="330,800 640,300 950,800" fill="#2b1a12"/>
+    <polygon points="850,800 1080,460 1280,800" fill="#20130e"/>
+    <polygon points="590,368 640,300 692,368 664,352 640,378 616,352" fill="#ff7b33" opacity=".85"/>
+    <path d="M640 378 Q628 520 652 800" stroke="#ff9e4f" stroke-width="10" fill="none" opacity=".55"/>
+    <path d="M0 742 Q320 700 640 742 T1280 742 L1280 800 L0 800Z" fill="#0d2b30" opacity=".8"/>
+  </svg>
+  <div class="embers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<div id="app"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
